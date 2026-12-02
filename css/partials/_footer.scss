@@ -57,10 +57,23 @@
             }
         }
         .f-2-2{
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            .autoria{
+                font-family: "Nunito Sans", sans-serif;
+                text-decoration: none;
+                font-size: 1rem;
+                font-weight: 300;
+                color: black;
+                display: flex;
+                align-items: center;
+                gap: .5rem;
+                transition: all .2s ease-in-out;
+                &:hover{
+                    font-weight: 500;
+                    color: pink;
+                }
+            }               
         }
+
 
         
     }

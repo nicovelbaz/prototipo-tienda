@@ -506,10 +506,20 @@
   line-height: 2.5rem;
   color: black;
 }
-.footer .f-2 .f-2-2 {
+.footer .f-2 .f-2-2 .autoria {
+  font-family: "Nunito Sans", sans-serif;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 300;
+  color: black;
   display: flex;
-  justify-content: center;
   align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+.footer .f-2 .f-2-2 .autoria:hover {
+  font-weight: 500;
+  color: pink;
 }
 .footer .f-3 .div-maps {
   height: 8rem;
